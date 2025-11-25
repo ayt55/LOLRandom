@@ -1,4 +1,3 @@
-import { random } from 'colors';
 import { championsTop,championsJungle,championsMid,championsADC,championsSupport } from './champions';
 
 interface Team  {role: string; champion: string};
